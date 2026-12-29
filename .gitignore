@@ -1,0 +1,9 @@
+*.dll
+*.obj
+*.exp
+*.lib
+*.pdb
+*.log
+*.zip
+build/
+dist/
